@@ -4,7 +4,7 @@ Mitä tehtävänä:
 
 Spritejen yhdistäminen peliin.
 
-Animaation toimintan saaminen liikkuessa
+Animaation toimintaan saaminen liikkuessa
 
 Linnun ja ketun liikkuvuus
 
