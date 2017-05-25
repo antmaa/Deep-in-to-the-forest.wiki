@@ -8,4 +8,10 @@ Animaation toimintan saaminen liikkuessa
 
 Linnun ja ketun liikkuvuus
 
+dialogi cutscenes tai miten sen nyt aikoo toteuttaa ( kysy enemmän multa jos teet sitä)
+
+musiikin integrointi
+
+
+
 
