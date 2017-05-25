@@ -12,6 +12,8 @@ dialogi cutscenes tai miten sen nyt aikoo toteuttaa ( kysy enemmän multa jos te
 
 musiikin integrointi
 
+taustan liike eri tahtiin
+
 
 
 
