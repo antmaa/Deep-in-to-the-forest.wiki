@@ -14,6 +14,8 @@ musiikin integrointi
 
 taustan liike eri tahtiin
 
+Ja kaikkea mitä vaan tulee mieleen, mikä parantaisi
+
 
 
 
